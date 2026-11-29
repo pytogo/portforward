@@ -1376,7 +1376,7 @@ dependencies = [
 
 [[package]]
 name = "portforward"
-version = "0.7.6"
+version = "0.7.7"
 dependencies = [
  "anyhow",
  "env_logger",
@@ -2206,7 +2206,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "utf-8"
-version = "0.7.6"
+version = "0.7.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "09cc8ee72d2a9becf2f2febe0205bbed8fc6615b7cb429ad062dc7b7ddd036a9"
 
