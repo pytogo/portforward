@@ -4,6 +4,14 @@ History
 
 Unreleased
 ----------
+* tbd
+
+0.7.8 (2026-11-29)
+----------
+* Update cargo.lock
+
+0.7.7 (2026-11-29) - broken
+----------
 * Add support for Python 3.15 (update PyO3 to 0.30)
 * Drop support for Python 3.7 and 3.8 (no longer supported by PyO3)
 
