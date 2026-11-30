@@ -24,22 +24,22 @@ jobs:
     strategy:
       matrix:
         platform:
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: x86_64
             maturin_args: ""
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: x86
             maturin_args: ""
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: aarch64
             maturin_args: --no-default-features --features openssl-tls,kubederive,ws,latest,runtime
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: armv7
             maturin_args: --no-default-features --features openssl-tls,kubederive,ws,latest,runtime
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: s390x
             maturin_args: ""
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: ppc64le
             maturin_args: ""
     steps:
@@ -87,16 +87,16 @@ jobs:
     strategy:
       matrix:
         platform:
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: x86_64
             maturin_args: ""
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: x86
             maturin_args: ""
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: aarch64
             maturin_args: --no-default-features --features openssl-tls,kubederive,ws,latest,runtime
-          - runner: ubuntu-22.04
+          - runner: ubuntu-24.04
             target: armv7
             maturin_args: --no-default-features --features openssl-tls,kubederive,ws,latest,runtime
     steps:
